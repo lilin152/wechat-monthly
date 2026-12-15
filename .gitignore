@@ -1,0 +1,14 @@
+*
+!*/
+!README.md
+!LICENSE
+!.gitignore
+!skills/wechat-monthly/SKILL.md
+!skills/wechat-monthly/scripts/main.py
+!skills/wechat-monthly/scripts/pyproject.toml
+!skills/wechat-monthly/scripts/uv.lock
+!tests/test_month.py
+.venv/
+build/
+dist/
+__pycache__/
